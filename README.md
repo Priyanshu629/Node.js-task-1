@@ -8,5 +8,7 @@
 
 - make .env file and make two variable one PORT=5000 and other DB_URL=your local mongodb url
 
+- run your mongodb server 
+
 - open terminal and type `npm run dev` for running local server
 
